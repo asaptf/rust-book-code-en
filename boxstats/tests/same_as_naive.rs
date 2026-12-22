@@ -1,0 +1,69 @@
+//! The new version must match the old one on any log, malformed ones included.
+
+mod naive;
+
+use boxstats::summarize;
+use naive::summarize as summarize_naive;
+
+const TRICKY: &[&str] = &[
+    "Solaris;+1;+5;+45000;a\n",
+    "\u{a0}Solaris\u{3000};1;5;45000;\u{2003}a\n",
+    "Solaris;1;5;45000;a\r\nStalker;1;6;50000;b\r\n",
+    "Solaris;1;5;45000;a\n \t \n\u{a0}\nStalker;1;6;50000;b\n",
+    "Solaris;4294967296;5;45000;a\nSolaris;4294967295;5;45000;b\n",
+    "Solaris;1;5;-0;a\nSolaris;1;6;99999999999999999999;b\n",
+    "B;1;1;100;a\nA;1;2;100;b\nC;1;3;50;c\nC;1;4;50;d\na;1;5;100;e\n",
+    "Solaris;1;5;x;a\nSolaris;1;6;45000;a\n",
+    "Solaris;1;5;45000;a\nSolaris;1;6;45000; a \n",
+    ";1;5;45000;a\nSolaris;1;5;45000;\nSolaris;1;5;45000;b;\n",
+    "Solaris;1;5;45000;a\rStalker;1;6;50000;b",
+];
+
+#[test]
+fn tricky_logs() {
+    for log in TRICKY {
+        assert_eq!(summarize(log), summarize_naive(log), "{log:?}");
+    }
+}
+
+/// Logs made of pieces found in the tricky cases, shuffled by a generator.
+#[test]
+fn random_logs() {
+    let pieces = [
+        "Solaris",
+        " Stalker ",
+        "\u{a0}Ü",
+        "",
+        "1",
+        "+5",
+        "-1",
+        "007",
+        "4294967296",
+        "45000",
+        "+0",
+        "-0",
+        "x",
+        "a",
+        " a",
+        "b",
+        "\u{3000}b",
+    ];
+    let mut state = 0x9E37_79B9_7F4A_7C15u64;
+    let mut next = move || {
+        state ^= state << 13;
+        state ^= state >> 7;
+        state ^= state << 17;
+        state
+    };
+    for _ in 0..2000 {
+        let mut log = String::new();
+        for _ in 0..next() % 30 {
+            let fields = 3 + next() % 4;
+            let line: Vec<&str> =
+                (0..fields).map(|_| pieces[(next() % pieces.len() as u64) as usize]).collect();
+            log.push_str(&line.join(";"));
+            log.push_str(if next() % 5 == 0 { "\r\n" } else { "\n" });
+        }
+        assert_eq!(summarize(&log), summarize_naive(&log), "{log:?}");
+    }
+}

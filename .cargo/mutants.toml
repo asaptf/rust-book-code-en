@@ -1,0 +1,4 @@
+# cargo-mutants settings for the weekly CI run (chapter 45).
+# main.rs in the examples is a thin wrapper over the library: it has no tests, and every
+# mutant in it survives. That is noise, not news, and it teaches you to skip the report.
+exclude_globs = ["**/src/main.rs"]

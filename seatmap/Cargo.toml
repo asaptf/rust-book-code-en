@@ -1,0 +1,17 @@
+[package]
+name = "seatmap"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+description = "A hall layout without the standard library: for a microcontroller and WebAssembly (Chapter 43)"
+
+[features]
+# std is needed only to print to a terminal (Layout::print). Without it the crate builds for
+# a microcontroller: cargo build -p seatmap --no-default-features --target thumbv7em-none-eabihf
+default = ["std"]
+std = []
+
+[lints]
+workspace = true

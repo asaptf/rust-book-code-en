@@ -1,0 +1,10 @@
+# row seat ticket
+3 4 adult
+3 5 student
+3 5 adult
+12 1 adult
+3 x child
+3 6
+4 2 pensioner
+0 1 adult
+4 3 child

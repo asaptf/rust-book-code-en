@@ -1,0 +1,20 @@
+[package]
+name = "topchart"
+version = "0.1.0"
+description = "The day's box office chart from a sales log: benchmarks and coverage (Chapter 27)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+divan = "0.1"
+
+[[bench]]
+name = "top"
+harness = false
+
+[lints]
+workspace = true

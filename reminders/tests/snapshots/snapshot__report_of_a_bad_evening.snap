@@ -1,0 +1,12 @@
+---
+source: reminders/tests/snapshot.rs
+expression: report.to_string()
+---
+sent: 2
+  +70000000001
+  +70000000003
+bad numbers: 1
+  +70000000002
+postponed: 2
+  +70000000004
+  +70000000005

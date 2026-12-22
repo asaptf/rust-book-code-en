@@ -1,0 +1,13 @@
+[package]
+name = "ids"
+version = "0.1.0"
+description = "Movie theater identifiers declared with a macro_rules! macro (Chapter 21)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

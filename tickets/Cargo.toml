@@ -1,0 +1,11 @@
+[package]
+name = "tickets"
+version = "0.1.0"
+description = "Kinds of tickets and states of seats: enums, match, Option (chapter 11)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

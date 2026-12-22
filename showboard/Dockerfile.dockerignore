@@ -1,0 +1,6 @@
+# Docker uses this file when you build with -f showboard/Dockerfile.
+target
+.git
+# Without this, rustup in the image downloads its own 1.100 with all the components from
+# the file, though 1.100.1 is already there: an extra half minute per uncached build.
+rust-toolchain.toml

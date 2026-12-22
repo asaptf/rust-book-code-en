@@ -1,0 +1,4 @@
+# The compiler version all the examples were checked on (chapter 1, section 1.6).
+[toolchain]
+channel = "1.100"
+components = ["rustfmt", "clippy", "rust-analyzer", "rust-src"]

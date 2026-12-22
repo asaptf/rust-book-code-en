@@ -1,0 +1,13 @@
+[package]
+name = "afisha"
+version = "0.1.0"
+description = "A screening schedule that copies no strings: references in structs, lifetimes, when owning is better (Chapter 17)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

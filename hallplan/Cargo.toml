@@ -1,0 +1,13 @@
+[package]
+name = "hallplan"
+version = "0.1.0"
+description = "A hall schedule with a break for cleaning: a task set by tests (Chapter 33)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

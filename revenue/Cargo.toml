@@ -1,0 +1,13 @@
+[package]
+name = "revenue"
+version = "0.1.0"
+description = "A movie theater's revenue: closures, iterator adapters, your own iterator, a loop and an iterator in assembly (Chapter 18)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

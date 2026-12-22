@@ -1,0 +1,13 @@
+[package]
+name = "salesreport"
+version = "0.1.0"
+description = "A sales report: JSON and date parsing without dependencies (chapter 36)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

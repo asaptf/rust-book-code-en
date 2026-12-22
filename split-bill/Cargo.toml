@@ -1,0 +1,11 @@
+[package]
+name = "split-bill"
+version = "0.1.0"
+description = "Splitting a restaurant bill: money in kopecks, no floats and no `as` (chapter 5)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

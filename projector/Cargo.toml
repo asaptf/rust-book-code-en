@@ -1,0 +1,13 @@
+[package]
+name = "projector"
+version = "0.1.0"
+description = "A screening as a state machine in types: typestate, PhantomData, patterns, and let else (Chapter 20)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

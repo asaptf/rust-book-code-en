@@ -1,0 +1,27 @@
+[package]
+name = "pricelist"
+version = "0.1.0"
+description = "A price list where a machine checks the rules for agents (Chapter 32)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+# Its own lints instead of `workspace = true`: one package can't combine the two forms.
+# The shared workspace lints are repeated; below are the strict ones the package is about.
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+# The rules from AGENTS.md that a machine can check.
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+as_conversions = "deny"
+float_arithmetic = "deny"

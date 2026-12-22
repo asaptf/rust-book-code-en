@@ -1,0 +1,11 @@
+[package]
+name = "marquee"
+version = "0.1.0"
+description = "The board above the box office: String and &str, UTF-8, slices, Cow (Chapter 9)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

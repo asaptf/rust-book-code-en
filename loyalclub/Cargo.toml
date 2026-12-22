@@ -1,0 +1,13 @@
+[package]
+name = "loyalclub"
+version = "0.1.0"
+description = "Three borrowing errors and how to fix them without clone, RefCell, or 'static (Chapter 34)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

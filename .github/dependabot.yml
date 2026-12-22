@@ -1,0 +1,13 @@
+# Updates for actions pinned by hash (chapter 49). Dependabot changes the hash and the
+# version comment together. We don't update Cargo.lock here: dependency versions in the
+# examples are part of the book's text.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # We take a new version no sooner than a week after it comes out: if it was released
+    # from a compromised account, a week is usually enough for someone to notice.
+    cooldown:
+      default-days: 7

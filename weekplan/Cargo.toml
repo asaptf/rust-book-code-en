@@ -1,0 +1,13 @@
+[package]
+name = "weekplan"
+version = "0.1.0"
+description = "A week's schedule after review: canceling, shifting, and copying a day without bypassing the checks (chapter 35)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

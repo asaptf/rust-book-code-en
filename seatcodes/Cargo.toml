@@ -1,0 +1,16 @@
+[package]
+name = "seatcodes"
+version = "0.2.0"
+description = "Seat codes in a hall: 'A12' and ranges like 'A3-A6'. A release with an incompatible API (Chapter 47)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+readme = "README.md"
+# Only what's listed goes into the archive for crates.io. A new file in the repository
+# (a script, .env, big test data) won't end up there by itself.
+include = ["/src/**", "/tests/**", "/README.md", "/CHANGELOG.md"]
+# The book's examples aren't published on crates.io; a real crate doesn't need this line.
+publish = false
+
+[lints]
+workspace = true

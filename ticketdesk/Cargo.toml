@@ -1,0 +1,16 @@
+[package]
+name = "ticketdesk"
+version = "0.1.0"
+description = "A box office after review: one lock for all state, never across .await (chapter 31)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "time"] }
+
+[lints]
+workspace = true

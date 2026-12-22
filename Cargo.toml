@@ -1,0 +1,69 @@
+# Examples from "Rust for the Age of Agents": one Cargo workspace.
+# Each folder is a separate package; the shared target/ folder is in the root.
+[workspace]
+resolver = "3"
+members = [
+    "ferris-walk", # chapters 1–2
+    "beach-map",   # chapter 3
+    "word-freq",   # chapter 4
+    "split-bill",  # chapter 5
+    "cinema",      # chapter 6
+    "multiplex",   # chapter 7
+    "box-office",  # chapter 8
+    "marquee",     # chapter 9
+    "showtime",    # chapter 10
+    "tickets",     # chapter 11
+    "orders",      # chapter 12
+    "bookings",    # chapter 13
+    "theater",     # chapter 14
+    "tariffs",     # chapter 15
+    "till",        # chapter 16
+    "afisha",      # chapter 17
+    "revenue",     # chapter 18
+    "loyalty",     # chapter 19
+    "projector",   # chapter 20
+    "ids",         # chapter 21
+    "refunds",     # chapter 22
+    "seating",     # chapter 23
+    "discounts",   # chapter 24
+    "reminders",   # chapter 25
+    "seatspec",    # chapter 26
+    "topchart",    # chapter 27
+    "sellout",     # chapter 28
+    "ticketcodes", # chapter 29
+    "showtimes",   # chapter 30
+    "ticketdesk",  # chapter 31
+    "pricelist",  # chapter 32
+    "hallplan",  # chapter 33
+    "loyalclub",  # chapter 34
+    "weekplan",  # chapter 35
+    "salesreport",  # chapter 36
+    "seance",  # chapter 37
+    "repertoire",  # chapter 38
+    "ticketdb",  # chapter 39
+    "checkout",  # chapter 40
+    "boxstats",  # chapter 41
+    "seatbits",  # chapter 42
+    "seatmap",  # chapter 43
+    "ticketfmt",  # chapter 44
+    "seatclass",  # chapter 45
+    "showboard",  # chapter 46
+    "seatcodes",  # chapter 47
+    "fares",  # chapter 48
+]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.85" # the first version with the 2024 edition
+license = "MIT"
+publish = false
+
+# Shared lint rules. A package turns them on with `[lints] workspace = true`.
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+# Stubs compile anywhere (their type is `!`) and only fail when run (chapter 6).
+todo = "warn"
+unimplemented = "warn"

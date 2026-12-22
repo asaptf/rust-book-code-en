@@ -1,0 +1,33 @@
+# Dependency rules for the examples workspace (chapter 36).
+# To check: cargo deny check
+
+[graph]
+all-features = true
+
+[advisories]
+# Vulnerabilities and abandoned crates from the RustSec database are errors.
+ignore = []
+
+[licenses]
+# Licenses that are allowed without questions. A new license in the tree is a reason
+# to read it and decide, not to add it here silently.
+# BSD-3-Clause was added in chapter 38: matchit, the router inside axum, needs it.
+# Zlib was added in chapter 39: foldhash (through hashbrown) in sqlx needs it.
+allow = ["MIT", "Apache-2.0", "Unicode-3.0", "BSD-3-Clause", "Zlib"]
+confidence-threshold = 0.9
+# Dev-dependencies too: their code runs in CI during `cargo test`.
+include-dev = true
+
+[bans]
+# Two versions of one crate in the tree are a warning: often that's the price
+# of an upgrade, but sometimes it's the sign of a forgotten dependency.
+multiple-versions = "warn"
+# `version = "*"` in Cargo.toml is forbidden.
+wildcards = "deny"
+deny = []
+
+[sources]
+# Only crates.io: no git dependencies and no other registries.
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

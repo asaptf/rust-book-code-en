@@ -1,0 +1,16 @@
+[package]
+name = "discounts"
+version = "0.1.0"
+description = "A discount spread over receipt lines, a receipt to text and back: properties, not examples (Chapter 24)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints]
+workspace = true

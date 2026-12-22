@@ -1,0 +1,12 @@
+# In tests, unwrap and panic are a normal way to say "there should be no error here".
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+
+# float_arithmetic catches only the arithmetic, not the type itself: it will miss an `f64`
+# field or `parse::<f64>()`. We ban the type separately.
+disallowed-types = [
+    { path = "f64", reason = "money is whole kopecks in u64" },
+    { path = "f32", reason = "money is whole kopecks in u64" },
+]

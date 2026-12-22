@@ -1,0 +1,11 @@
+[package]
+name = "showtime"
+version = "0.1.0"
+description = "A screening at a movie theater: structs, methods, a builder, and the Money newtype (chapter 10)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

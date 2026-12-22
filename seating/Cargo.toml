@@ -1,0 +1,16 @@
+[package]
+name = "seating"
+version = "0.1.0"
+description = "Seating a group in a hall: a human writes the tests, an agent the implementation (Chapter 23)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints]
+workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "ticketfmt"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+description = "Movie tickets: box office lines, prices, receipts; three mistakes only a full CI can see (chapter 44)"
+
+[features]
+# Ticket export to CSV for accounting. CI checks it too: cargo test --all-features
+csv = []
+
+[lints]
+workspace = true

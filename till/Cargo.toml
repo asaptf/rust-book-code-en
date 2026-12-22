@@ -1,0 +1,13 @@
+[package]
+name = "till"
+version = "0.1.0"
+description = "A mixed receipt: Box<dyn Trait>, the vtable, an enum instead of a trait object (Chapter 16)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

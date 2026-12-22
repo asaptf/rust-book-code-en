@@ -1,0 +1,13 @@
+[package]
+name = "sellout"
+version = "0.1.0"
+description = "Several box offices sell seats in one hall from different threads (Chapter 28)"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true
