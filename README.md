@@ -11,8 +11,9 @@
 <p align="center"><a href="https://github.com/asaptf/rust-book-code-en/actions/workflows/ci.yml"><img src="https://github.com/asaptf/rust-book-code-en/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
 
 All the examples from *Rust for the Age of Agents: The Language That Checks Code for You
-and Your Agents*, [available on Amazon](https://www.amazon.com/dp/B0HXDPMQL5). Every example builds and passes its tests on
-Linux, macOS, and Windows: CI checks that on every change.
+and Your Agents*, [available on Amazon](https://www.amazon.com/dp/B0HXDPMQL5).
+Every example builds and passes its tests on Linux, macOS, and Windows: CI checks that on
+every change.
 
 ## How to run it
 
