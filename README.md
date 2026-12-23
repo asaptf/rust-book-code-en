@@ -1,8 +1,17 @@
-# Code for the book "Rust for the Age of Agents"
+<p align="center"><a href="https://www.amazon.com/dp/B0HXDPMQL5"><img src="images/cover.png" width="280" alt="Cover of Rust for the Age of Agents: a crab holding up a terminal window"></a></p>
 
-[![CI](https://github.com/asaptf/rust-book-code-en/actions/workflows/ci.yml/badge.svg)](https://github.com/asaptf/rust-book-code-en/actions/workflows/ci.yml)
+<h1 align="center">Rust for the Age of Agents</h1>
 
-All the examples from Andrey Sapunov's book. Every example builds and passes its tests on
+<p align="center"><b>Code for the book</b> by Andrey Sapunov</p>
+
+<p align="center"><a href="https://github.com/asaptf/rust-book-code-ru">Русский</a> · <b>English</b></p>
+
+<p align="center"><a href="https://www.amazon.com/dp/B0HXDPMQL5"><b>Get the book on Amazon</b></a></p>
+
+<p align="center"><a href="https://github.com/asaptf/rust-book-code-en/actions/workflows/ci.yml"><img src="https://github.com/asaptf/rust-book-code-en/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
+
+All the examples from *Rust for the Age of Agents: The Language That Checks Code for You
+and Your Agents*, [available on Amazon](https://www.amazon.com/dp/B0HXDPMQL5). Every example builds and passes its tests on
 Linux, macOS, and Windows: CI checks that on every change.
 
 ## How to run it

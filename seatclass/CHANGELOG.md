@@ -13,7 +13,7 @@ An incompatible release: before 1.0 that means a minor version bump.
 ## 0.3.0
 
 - `SeatKind::Wheelchair`: a place for a viewer in a wheelchair, priced as a standard seat.
-- `Seat::from_str` understands the letters `S`, `V`, `W`.
+- `SeatKind::from_str` understands the letters `S`, `V`, `W`.
 
 ## 0.2.0
 

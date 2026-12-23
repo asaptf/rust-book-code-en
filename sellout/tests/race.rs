@@ -10,7 +10,7 @@ fn crowd(offices: u32, people: u32, seats: usize) -> Vec<Vec<Request>> {
             (0..people)
                 .map(|n| Request {
                     customer: office * people + n,
-                    // Everyone starts from the middle of the first row and will take any seat.
+                    // Everyone starts from the middle of the hall and will take any seat.
                     wanted: (0..seats).map(|i| (i + seats / 2) % seats).collect(),
                 })
                 .collect()
